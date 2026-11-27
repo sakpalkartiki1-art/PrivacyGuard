@@ -1,0 +1,6 @@
+{
+  "name": "PrivacyGuard",
+  "description": "Browser-local PII detection, redaction, and data sanitization platform for AI-ready workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

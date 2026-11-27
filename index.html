@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PrivacyGuard — Local-First PII Detection & Data Sanitization</title>
+    <meta
+      name="description"
+      content="Detect, mask, redact, and pseudonymize sensitive PII locally in your browser before sharing documents with AI tools or external systems."
+    />
+    <meta property="og:title" content="PrivacyGuard — Local-First PII Detection & Data Sanitization" />
+    <meta
+      property="og:description"
+      content="Detect, mask, redact, and pseudonymize sensitive PII locally in your browser before sharing documents with AI tools or external systems."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('privacyguard-theme');
+          if (saved === 'light') {
+            document.documentElement.classList.remove('dark');
+          } else {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F5F9FA] text-slate-900 dark:bg-[#040A08] dark:text-slate-100 antialiased selection:bg-emerald-900/50 selection:text-emerald-100">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
